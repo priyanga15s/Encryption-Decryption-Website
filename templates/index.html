@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Encryption Tool</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Floating Elements -->
+<div class="floating-container">
+    <span>🌻</span>
+    <span>✨</span>
+    <span>🌼</span>
+    <span>💛</span>
+    <span>🌻</span>
+    <span>✨</span>
+    <span>🌼</span>
+</div>
+
+<div class="container">
+    <h1>🌻 Encryption Tool</h1>
+
+    <form method="POST">
+        <textarea name="text" placeholder="Enter your message..."></textarea>
+
+        <select name="method">
+            <option value="caesar">Caesar Cipher</option>
+            <option value="aes">AES Encryption</option>
+        </select>
+
+        <input type="number" name="shift" placeholder="Shift (Caesar only)">
+
+        <div class="buttons">
+            <button name="action" value="encrypt">Encrypt</button>
+            <button name="action" value="decrypt">Decrypt</button>
+        </div>
+    </form>
+
+    <div class="result-box">
+        {{ result }}
+    </div>
+</div>
+
+</body>
+</html>
